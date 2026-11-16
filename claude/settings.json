@@ -1,5 +1,6 @@
 {
   "cleanupPeriodDays": 365,
+  "remoteControlAtStartup": true,
   "permissions": {
     "allow": [
       "Skill(frontend-design:*)",
