@@ -6,3 +6,4 @@ vim/doc/tags-ja
 claude/*
 !claude/user-instructions.md
 !claude/settings.json
+!claude/skills/

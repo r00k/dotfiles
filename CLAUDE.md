@@ -52,6 +52,7 @@ Use uv for Python projects and package management.
 
 The following are managed by `rake install`:
 - `claude/user-instructions.md` → `~/.claude/CLAUDE.md`
+- `claude/skills/visual-report` → `~/.claude/skills/visual-report` (a personal skill; `~/.claude/skills` itself is not managed here, so each skill is linked by name)
 - `.claude/settings.json` → `~/.claude/settings.json`
 - `.claude/settings.local.json` → `~/.claude/settings.local.json`
 
