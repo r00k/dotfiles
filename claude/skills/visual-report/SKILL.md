@@ -17,9 +17,21 @@ Do not load or use the artifact-design skill, and do not follow the publishing t
 
 ## The method, in this order
 
-1. **Write the hallway answer first**, as plain text, before any design: what you would say to the user aloud in at most 60 words, ending with what you need from them. Everything visible when the page loads must be a picture of that script and nothing more. If the whole picture rests on a caveat (simulated, not yet tried for real), the script says so in a few words and so does the page, beside the verdict.
+1. **Write the hallway answer first**, as plain text, before any design: what you would say to the user aloud in at most 60 words, ending with what you need from them, or that you need nothing. Everything visible when the page loads must be a picture of that script and nothing more. If the whole picture rests on a caveat (simulated, not yet tried for real), the script says so in a few words and so does the page, beside the verdict.
 
-2. **Show the product, not the system.** Do not draw an architecture diagram. Orient the reader with what a person using the product actually sees: a small mock of the screen or situation this work is about. Show what changed as a before and after of that picture. Put each decision as the two (or few) pictures being chosen between, with your recommendation marked. Next to each decision put a button that copies a ready reply for the user to paste into the chat.
+2. **Draw the subject as the reader would point at it.** Ask what the reader would see, feel or measure if they were in the room, and draw that rather than how it works inside. Pick the form that fits the subject:
+   - something people look at (an app, a page, a document): a small mock of it
+   - an outcome you can measure (speed, cost, quality, error rate): the number then and now, against the target
+   - an event or investigation (an outage, a bug hunt, a call that went wrong): a timeline of what happened, the cause marked
+   - a plan or work under way: the steps, each marked done, in hand or next
+   - findings or research: the claims ranked by how much they change what the reader does, each with how strong its evidence is
+   - a choice between options: the options side by side on the few criteria that decide it
+
+   One report may mix forms, one per part. Draw the internals (architecture, code structure) only when they are themselves what changed or what is being decided.
+
+   Where something changed, show the same picture before and after. Where nothing came before (new findings, a first plan), skip that.
+
+   Put each decision as its options side by side, your recommendation marked, with a button beside it that copies a ready reply for the user to paste into the chat. If no decision is waiting, the page says so plainly next to the verdict.
 
 3. **Depth opens in place**, under the thing it explains, in two further levels.
    - Why: one short claim as a heading, one small picture or a table of a few numbers, at most one line of caption.
