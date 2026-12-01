@@ -41,4 +41,7 @@
 	helper = 
 	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://ampcode.com"]
+	helper = 
 	helper = !amp git-credential-helper
+[url "https://github.com/"]
+	insteadOf = git@github.com:

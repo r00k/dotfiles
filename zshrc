@@ -1,9 +1,9 @@
 # Allow completing of the remainder of a command
 bindkey "^N" insert-last-word
 
-# Show contents of directory after cd-ing into it (not for Claude Code, where it floods output)
+# Show contents of directory after cd-ing into it (not for agent/tool shells, where it floods output)
 chpwd() {
-  [[ -n $CLAUDECODE ]] && return
+  [[ -o interactive && -t 1 && -z "$CLAUDECODE" ]] || return
   ls -lrthG
 }
 
