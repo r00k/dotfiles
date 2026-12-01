@@ -142,6 +142,13 @@ map <C-h> :nohl<cr>
 " (e.g. in .bashrc or .zshrc)
 map <C-s> <esc>:w<CR>
 imap <C-s> <esc>:w<CR>
+" Rex (as of 0.1.0-preview.38) accepts modifyOtherKeys but sends Ctrl-S raw.
+" After vim sees its first encoded key, <C-s> stops matching and inserts ^S.
+" Don't request modifyOtherKeys in Rex.
+if $TERM_PROGRAM ==# 'rex'
+  set keyprotocol=
+  let &term = &term
+endif
 map <C-t> <esc>:tabnew<CR>
 map <C-x> <C-w>c
 
