@@ -44,6 +44,9 @@ export PATH
 # Update Homebrew once a week
 export HOMEBREW_AUTO_UPDATE_SECS=600000
 
+# Same editor git uses (core.editor); Rails credentials:edit needs one
+export EDITOR=vim
+
 # Default 1Password CLI account (personal; use --account tuple.1password.com for work)
 export OP_ACCOUNT=my.1password.com
 
