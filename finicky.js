@@ -1,8 +1,8 @@
 // Routes links to a Chrome profile. Finicky reloads this file on save.
 // Profile values: the name in Chrome's profile menu, or the folder name
 // from chrome://version → "Profile Path" (e.g. "Default", "Profile 1").
-const WORK = { name: "Google Chrome", profile: "Profile 1" };
-const PERSONAL = { name: "Google Chrome", profile: "Default" };
+const WORK = { name: "Google Chrome", profile: "Profile 5" };
+const PERSONAL = { name: "Google Chrome", profile: "Profile 1" };
 
 const WORK_APPS = [
   "com.tinyspeck.slackmacgap", // Slack
