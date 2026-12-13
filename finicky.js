@@ -36,10 +36,10 @@ export default {
   defaultBrowser: PERSONAL,
   options: { logRequests: false },
   handlers: [
-    // Redfetch: bundled app has a bundle ID; `cargo tauri dev` only has a process name.
+    // Redfetch tags its links #redfetch: run via `cargo tauri dev` it has no
+    // bundle ID, so Finicky can't detect it as the opener.
     {
-      match: (url, { opener }) =>
-        opener?.bundleId === "com.redfetch.app" || /^redfetch/i.test(opener?.name ?? ""),
+      match: (url, { opener }) => url.hash === "#redfetch" || opener?.bundleId === "com.redfetch.app",
       browser: FRANK,
     },
     // Hold a modifier while clicking to override: Option → Work, Shift → Personal.
