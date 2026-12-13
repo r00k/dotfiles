@@ -1,6 +1,5 @@
 {
   "cleanupPeriodDays": 365,
-  "remoteControlAtStartup": true,
   "permissions": {
     "allow": [
       "Skill(frontend-design:*)",
@@ -385,7 +384,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "sonnet",
   "hooks": {
     "SessionStart": [
       {
@@ -394,6 +392,17 @@
             "type": "command",
             "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
             "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "tldraw-offline",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/ben/skills/tldraw-offline/inject-server-context.mjs' SubagentStart"
           }
         ]
       }
@@ -423,6 +432,7 @@
       "effortLevel": "medium"
     }
   },
+  "fastMode": true,
   "awaySummaryEnabled": true,
   "tui": "fullscreen",
   "voice": {
@@ -432,6 +442,7 @@
   },
   "skipDangerousModePermissionPrompt": true,
   "theme": "dark",
+  "remoteControlAtStartup": true,
   "agentPushNotifEnabled": false,
   "autoMode": {
     "environment": [
@@ -462,5 +473,8 @@
       "**routine under <user>/ prefix qualifiers**: none found — ~/.claude/CLAUDE.md instructs committing/pushing from `~/.dotfiles` via explicit `cd` when working in `~/.claude`, but that is a user doc instruction, not verified recon evidence"
     ]
   },
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  }
 }
