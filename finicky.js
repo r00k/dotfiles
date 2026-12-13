@@ -3,6 +3,7 @@
 // from chrome://version → "Profile Path" (e.g. "Default", "Profile 1").
 const WORK = { name: "Google Chrome", profile: "Profile 5" };
 const PERSONAL = { name: "Google Chrome", profile: "Profile 1" };
+const FRANK = { name: "Google Chrome", profile: "Frank" };
 
 const WORK_APPS = [
   "com.tinyspeck.slackmacgap", // Slack
@@ -35,6 +36,12 @@ export default {
   defaultBrowser: PERSONAL,
   options: { logRequests: false },
   handlers: [
+    // Redfetch: bundled app has a bundle ID; `cargo tauri dev` only has a process name.
+    {
+      match: (url, { opener }) =>
+        opener?.bundleId === "com.redfetch.app" || /^redfetch/i.test(opener?.name ?? ""),
+      browser: FRANK,
+    },
     // Hold a modifier while clicking to override: Option → Work, Shift → Personal.
     { match: () => finicky.getModifierKeys().option, browser: WORK },
     { match: () => finicky.getModifierKeys().shift, browser: PERSONAL },
