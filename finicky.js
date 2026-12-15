@@ -1,8 +1,8 @@
 // Routes links to a Chrome profile. Finicky reloads this file on save.
-// Profile values: the name in Chrome's profile menu, or the folder name
-// from chrome://version → "Profile Path" (e.g. "Default", "Profile 1").
-const WORK = { name: "Google Chrome", profile: "Profile 5" };
-const PERSONAL = { name: "Google Chrome", profile: "Profile 1" };
+// Profile values: the name in Chrome's profile menu. Use names, not folder
+// names ("Profile 1"): folder names differ between Macs.
+const WORK = { name: "Google Chrome", profile: "tuple.app" };
+const PERSONAL = { name: "Google Chrome", profile: "benorenstein.com" };
 const FRANK = { name: "Google Chrome", profile: "Frank" };
 
 const WORK_APPS = [
