@@ -30,6 +30,8 @@ const WORK_HOSTS = [
   "secure.helpscout.net",
   "savvycal.com",
   "fly.customer.io",
+  "plain.com",
+  /.*\.plain\.com$/,
 ];
 
 export default {
