@@ -37,6 +37,7 @@ path=(
   $HOME/.dotfiles/bin
   $HOME/.local/bin
   $HOME/bin
+  $HOME/.blood/bin
   $path
 )
 export PATH
