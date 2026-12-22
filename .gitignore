@@ -7,3 +7,6 @@ claude/*
 !claude/user-instructions.md
 !claude/settings.json
 !claude/skills/
+# Managed by Claude Code: skills synced from claude.ai, and deleted ones.
+claude/skills/synced/
+claude/skills/.trash/

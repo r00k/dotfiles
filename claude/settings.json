@@ -1,5 +1,8 @@
 {
   "cleanupPeriodDays": 365,
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  },
   "permissions": {
     "allow": [
       "Skill(frontend-design:*)",
@@ -430,6 +433,9 @@
     },
     "claude-sonnet-5-5": {
       "effortLevel": "medium"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "high"
     }
   },
   "fastMode": true,
@@ -473,8 +479,5 @@
       "**routine under <user>/ prefix qualifiers**: none found — ~/.claude/CLAUDE.md instructs committing/pushing from `~/.dotfiles` via explicit `cd` when working in `~/.claude`, but that is a user doc instruction, not verified recon evidence"
     ]
   },
-  "voiceEnabled": true,
-  "env": {
-    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
-  }
+  "voiceEnabled": true
 }
